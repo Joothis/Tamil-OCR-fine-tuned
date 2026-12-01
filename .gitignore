@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Large or private data: never commit
+data/synth/
+data/real_test/images/
+data/public/
+results/
+checkpoints/
+wandb/
+.env
+data/tessdata_best/
+data/fonts/
+data/corpus/
